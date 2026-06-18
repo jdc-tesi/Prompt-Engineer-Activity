@@ -1,0 +1,6 @@
+{
+  "name": "Expenses Tracker",
+  "description": "Daily expenses tracker featuring robust balance management, overlimit alerts, and interactive monthly analytics designed with clean architecture principles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
